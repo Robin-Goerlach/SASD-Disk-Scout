@@ -1,0 +1,22 @@
+# Out-of-source builds
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+*.o
+*.obj
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+# Local tooling and reports
+/.cache/
+/.idea/
+/.vscode/
+.DS_Store
+*.swp
+*.tmp
+# Local scan artifacts (avoid committing sensitive paths)
+/local-reports/
